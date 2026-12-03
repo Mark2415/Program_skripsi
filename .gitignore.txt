@@ -1,0 +1,31 @@
+# rahasia
+secret.env
+*.env
+.streamlit/secrets.toml
+dashboard/.streamlit/secrets.toml
+# data dan hasil (diadaptasi dari .gitignore lama)
+data_mentah*/
+database/
+*.db
+*.db-wal
+*.db-shm
+*.csv
+*.pkl
+hasil/
+logs/
+dashboard/runtime/
+# lain-lain
+__pycache__/
+*.pyc
+.venv/
+.pustaka_ok
+*_hasil.ipynb
+*.mp4
+# dipertahankan dari .gitignore sebelumnya
+.env
+**/.streamlit/secrets.toml
+.ipynb_checkpoints/
+*.db-journal
+runtime/
+# folder data adalah repo terpisah dan berisi data pelanggan
+data/

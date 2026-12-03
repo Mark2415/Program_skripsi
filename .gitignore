@@ -1,18 +1,25 @@
-# Rahasia
 secret.env
 *.env
-.env
-**/.streamlit/secrets.toml
-
-# Berkas sementara
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
+.streamlit/secrets.toml
+dashboard/.streamlit/secrets.toml
+data_mentah*/
+database/
+*.db
 *.db-wal
 *.db-shm
+*.csv
+*.pkl
+hasil/
+logs/
+dashboard/runtime/
+__pycache__/
+*.pyc
+.venv/
+.pustaka_ok
+*_hasil.ipynb
+.env
+**/.streamlit/secrets.toml
+.ipynb_checkpoints/
 *.db-journal
 runtime/
-logs/
-
-# Folder data adalah repo git terpisah (Mark2415/data) dan berisi data pelanggan
 data/
